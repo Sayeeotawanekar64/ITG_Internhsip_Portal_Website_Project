@@ -1,1 +1,1 @@
-# ITG_Internhsip_Portal_Website_Project
+# ITG_Internship_Portal_Website_Project
